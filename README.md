@@ -82,4 +82,4 @@ Si deseas contribuir, puedes:
 
 ## Licencia
 
-Este proyecto es de código abierto. Consulta el archivo de licencia si existe.
+Este proyecto es de código abierto. 
